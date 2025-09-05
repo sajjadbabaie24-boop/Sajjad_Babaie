@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1>فرم تماس</h1>
+  <form method="post" class="form">
+    <label>نام</label>
+    <input type="text" name="name" required>
+
+    <label>پیام</label>
+    <textarea name="message" rows="5" required></textarea>
+
+    <button type="submit">ارسال</button>
+  </form>
+{% endblock %}
